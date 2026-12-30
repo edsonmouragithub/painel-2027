@@ -706,11 +706,11 @@ function openReport(){
  #rel .rod{margin-top:8mm;font-size:8.5pt;color:#555;border-top:1px solid #ccc;padding-top:2mm}
  @page{size:A4;margin:14mm 14mm 16mm 14mm;@bottom-right{content:"Página " counter(page) " de " counter(pages);font-size:8pt;color:#555;font-family:Arial,Helvetica,sans-serif}}
  @media print{
-  html,body{background:#fff!important}
+  html,body{background:#fff!important;width:auto!important;height:auto!important;overflow:visible!important;zoom:1!important;transform:none!important}
   body>*:not(#rel){display:none!important}
-  #rel{position:static;background:none;padding:0;overflow:visible}
+  #rel{position:static!important;inset:auto!important;width:182mm!important;max-width:182mm!important;background:none;padding:0;margin:0;overflow:visible;z-index:auto}
   #rel .rbar{display:none!important}
-  #rel .a4{box-shadow:none;margin:0;width:auto;min-height:0;padding:0}
+  #rel .a4{box-shadow:none;margin:0;width:182mm!important;min-height:0;padding:0}
   #rel h2{break-after:avoid}
   #rel table{break-inside:auto}
   #rel tr{break-inside:avoid}
